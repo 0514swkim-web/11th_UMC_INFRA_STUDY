@@ -25,7 +25,7 @@ UMC 11기 인프라 트랙 워크북 실습·미션 기록입니다.
 |---|---|---|---|---|
 | 0 | 스터디 준비 (AWS 계정, IAM, CLI) | [#1](https://github.com/0514swkim-web/11th_UMC_INFRA_STUDY/pull/1) | [정리](docs/weeks/week00.md) | [무료 플랜](docs/captures/week00/01-aws-signup-free-plan.png) · [IAM 사용자](docs/captures/week00/03-iam-user-policy.png) |
 | 1 | 신뢰할 수 있는 배포 파이프라인 (무중단 배포) | [#2](https://github.com/0514swkim-web/11th_UMC_INFRA_STUDY/pull/2) | 다운타임 **8.6초 → 0초** · [정리](docs/weeks/week01.md) · [미션 기록](docs/missions/week01.md) | [before](docs/captures/week01/01-before-result-chart.png) · [배포 중 Draining](docs/captures/week01/15-tg-draining-mid-deploy.png) · [after](docs/captures/week01/18-after-result.png) |
-| 2 | 관측 가능한 시스템 만들기 (Grafana Cloud · Alloy · 한계 측정 · 알림) | (PR 생성 후 링크) | 꺾이는 지점 **600 rps** · 원인 **커넥션 풀 고갈** · [미션 기록](docs/missions/week02.md) | [대시보드](docs/captures/week02/15-dashboard-app.png) · [up 8개](docs/captures/week02/17-prom-up-8-series.png) · [p95 알림 메일](docs/captures/week02/24-alert-firing-mail.png) |
+| 2 | 관측 가능한 시스템 만들기 (Grafana Cloud · Alloy · 한계 측정 · 알림) | [#3](https://github.com/0514swkim-web/11th_UMC_INFRA_STUDY/pull/3) | 꺾이는 지점 **600 rps** · 원인 **커넥션 풀 고갈** · [미션 기록](docs/missions/week02.md) | [대시보드](docs/captures/week02/15-dashboard-app.png) · [up 8개](docs/captures/week02/17-prom-up-8-series.png) · [p95 알림 메일](docs/captures/week02/24-alert-firing-mail.png) |
 
 ## 1주차 한눈에 보기
 
