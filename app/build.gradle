@@ -27,6 +27,9 @@ dependencies {
 	implementation 'io.jsonwebtoken:jjwt-api:0.12.6'
 	runtimeOnly 'io.jsonwebtoken:jjwt-impl:0.12.6'
 	runtimeOnly 'io.jsonwebtoken:jjwt-jackson:0.12.6'
+	// [인프라 2주차 4.3] 지표 노출 — Actuator + Prometheus 형식(/actuator/prometheus)
+	implementation 'org.springframework.boot:spring-boot-starter-actuator'
+	runtimeOnly    'io.micrometer:micrometer-registry-prometheus'
 	compileOnly 'org.projectlombok:lombok'
 	runtimeOnly 'com.mysql:mysql-connector-j'
 	annotationProcessor 'org.projectlombok:lombok'

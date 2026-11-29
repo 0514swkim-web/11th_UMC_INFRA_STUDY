@@ -34,7 +34,8 @@ public class WebConfig implements WebMvcConfigurer {
                         "/members/email/**",    // 이메일 중복 체크
                         "/members/*/ratings",   // 유저별 평점 조회 (누구나 볼 수 있는 목록)
                         "/error",               // 스프링 내부 오류 경로
-                        "/health"               // [인프라 1주차] ALB 헬스 체크 — 토큰 없이 호출됨
+                        "/health",              // [인프라 1주차] ALB 헬스 체크 — 토큰 없이 호출됨
+                        "/actuator/**"          // [인프라 2주차] Alloy 가 토큰 없이 /actuator/prometheus 를 긁어 감
                 );
     }
 }
