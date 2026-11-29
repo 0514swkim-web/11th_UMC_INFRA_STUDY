@@ -20,3 +20,20 @@ spring:
 jwt:
   secret: ${JWT_SECRET} # 토큰 서명용 비밀키. 코드에 직접 쓰지 않음
   access-expiration: ${JWT_ACCESS_EXPIRATION} # 토큰 유효시간(초), 3600 = 1시간
+
+# [인프라 2주차 4.3] 지표 노출. 값은 워크북 원문 그대로.
+# 워크북은 distribution 이 management 바로 아래에 있지만, Spring Boot 의 키는
+# management.metrics.distribution.* 라서 metrics 아래로 한 칸 들여썼다.
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,prometheus    # prometheus를 직접 열어야 한다.
+  metrics:
+    tags:
+      application: ${spring.application.name}
+    distribution:
+      percentiles-histogram:
+        http.server.requests: true      # 이게 없으면 히스토그램이 아니라 합계만 나온다
+      slo:
+        http.server.requests: 50ms,100ms,200ms,300ms,500ms,800ms,1500ms,3s
